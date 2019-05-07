@@ -5,8 +5,8 @@ Embeddings are flexible and there are many options for using them in sports. We 
 ## Available Statistical Information
 
 Our basic idea are event logs of the form
+![f2]
 
-$\mathbf{x}_t,a_t,\mathit{player}_t$ 
 
 with integer time stamps $t$. The local features $\mathbf{x}_t$ include things like game time, $x-y$ location, score differential, manpower etc. At time $t$ action $a_t$ is taken by $\mathit{player}_t$. 
 
@@ -100,8 +100,7 @@ If we assume conditional independence and allow the code to depend on the histor
 
 
 
-
-
+[f2]: http://chart.apis.google.com/chart?cht=tx&chl=$\mathbf{x}_t,a_t,\mathit{player}_t$ 
 
 
 
