@@ -8,7 +8,7 @@ Our basic idea are event logs of the form
 ![f2]
 
 
-with integer time stamps $$t$$. The local features $\mathbf{x}_t$ include things like game time, $x-y$ location, score differential, manpower etc. At time $t$ action $a_t$ is taken by $\mathit{player}_t$. 
+with integer time stamps _t_. The local features $\mathbf{x}_t$ include things like game time, $x-y$ location, score differential, manpower etc. At time $t$ action $a_t$ is taken by $\mathit{player}_t$. 
 
 Focusing on player $i$, the data for this player is given by
 
