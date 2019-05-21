@@ -67,7 +67,7 @@ More details on how to use embeddings for team sports is summarized in our [disc
 
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=$t*1,\ldots,t*{30}$
-[f2]: http://chart.apis.google.com/chart?cht=tx&chl=$t*1\equalt*2\equal1$
+[f2]: http://chart.apis.google.com/chart?cht=tx&chl=$t*1=t*2=1$
 [f3]: http://chart.apis.google.com/chart?cht=tx&chl=$t*i=0$
 [f4]: http://chart.apis.google.com/chart?cht=tx&chl=E_k=mc^2-m_0c^2
 [f5]: http://chart.apis.google.com/chart?cht=tx&chl=E_k=mc^2-m_0c^2
